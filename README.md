@@ -1,6 +1,6 @@
 # HSR Relic Scanner Releases
 
-[Download the Windows installer](https://github.com/IsaacIsBetter/HSRRelicScanner-Releases/releases/latest/download/HSRRelicScanner-Setup.exe).
+[Download the Windows installer](https://github.com/IsaacIsBetter/HSRRelicScanner-Releases/releases/latest/download/HSRRelicScanner-Setup.msi).
 
 The installer includes automatic updates. Application source is maintained separately.
 
